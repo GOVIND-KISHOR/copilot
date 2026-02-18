@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Govind Kishor - Resume</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f4f4f4;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 20px auto;
+            background-color: white;
+            padding: 40px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+        
+        header {
+            border-bottom: 3px solid #0066cc;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+        
+        h1 {
+            font-size: 2.5em;
+            color: #0066cc;
+            margin-bottom: 5px;
+        }
+        
+        .title {
+            font-size: 1.2em;
+            color: #666;
+            margin-bottom: 10px;
+        }
+        
+        .contact-info {
+            font-size: 0.9em;
+            color: #555;
+        }
+        
+        .contact-info a {
+            color: #0066cc;
+            text-decoration: none;
+        }
+        
+        .section {
+            margin-bottom: 30px;
+        }
+        
+        .section h2 {
+            font-size: 1.4em;
+            color: #0066cc;
+            border-bottom: 2px solid #0066cc;
+            padding-bottom: 10px;
+            margin-bottom: 15px;
+        }
+        
+        .job, .education-item, .skill-category {
+            margin-bottom: 20px;
+        }
+        
+        .job-title {
+            font-weight: bold;
+            font-size: 1.1em;
+            color: #333;
+        }
+        
+        .company {
+            color: #0066cc;
+            font-style: italic;
+        }
+        
+        .date {
+            color: #888;
+            font-size: 0.9em;
+        }
+        
+        .job-description {
+            margin-top: 8px;
+            color: #555;
+        }
+        
+        .job-description ul {
+            margin-left: 20px;
+            margin-top: 8px;
+        }
+        
+        .job-description li {
+            margin-bottom: 5px;
+        }
+        
+        .skill-category h3 {
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 8px;
+        }
+        
+        .skills-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        
+        .skill-tag {
+            background-color: #e8f4ff;
+            color: #0066cc;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.9em;
+            border: 1px solid #0066cc;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Govind Kishor</h1>
+            <div class="title">Full Stack Developer | Software Engineer</div>
+            <div class="contact-info">
+                <p>Email: <a href="mailto:govind.kishor@email.com">govind.kishor@email.com</a> | 
+                Phone: +1 (555) 123-4567 | 
+                Location: San Francisco, CA | 
+                <a href="https://linkedin.com/in/govindkishor">LinkedIn</a> | 
+                <a href="https://github.com/govindkishor">GitHub</a></p>
+            </div>
+        </header>
+        
+        <section class="section">
+            <h2>Professional Summary</h2>
+            <p>Results-driven Full Stack Developer with 5+ years of experience designing and implementing scalable web applications. Proven expertise in modern JavaScript frameworks, cloud technologies, and agile development methodologies. Strong problem-solving skills with a track record of delivering high-quality solutions on time.</p>
+        </section>
+        
+        <section class="section">
+            <h2>Professional Experience</h2>
+            
+            <div class="job">
+                <div class="job-title">Senior Software Engineer</div>
+                <div class="company">Tech Innovations Inc. | San Francisco, CA</div>
+                <div class="date">Jan 2022 - Present</div>
+                <div class="job-description">
+                    <ul>
+                        <li>Led development of microservices architecture serving 1M+ daily active users</li>
+                        <li>Mentored team of 4 junior developers and conducted code reviews</li>
+                        <li>Reduced API response time by 40% through optimization and caching strategies</li>
+                        <li>Implemented CI/CD pipeline using Docker and Kubernetes</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="job">
+                <div class="job-title">Full Stack Developer</div>
+                <div class="company">Digital Solutions Ltd. | Austin, TX</div>
+                <div class="date">Jun 2019 - Dec 2021</div>
+                <div class="job-description">
+                    <ul>
+                        <li>Developed and maintained 15+ production applications using React and Node.js</li>
+                        <li>Designed RESTful APIs and database schemas for various client projects</li>
+                        <li>Improved code quality with unit testing, achieving 85% coverage</li>
+                        <li>Collaborated with cross-functional teams in agile environment</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="job">
+                <div class="job-title">Junior Web Developer</div>
+                <div class="company">Web Design Studio | Austin, TX</div>
+                <div class="date">Jul 2018 - May 2019</div>
+                <div class="job-description">
+                    <ul>
+                        <li>Built responsive websites using HTML5, CSS3, and JavaScript</li>
+                        <li>Collaborated with designers to implement pixel-perfect designs</li>
+                        <li>Fixed bugs and maintained existing client websites</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        
+        <section class="section">
+            <h2>Skills</h2>
+            
+            <div class="skill-category">
+                <h3>Frontend Technologies</h3>
+                <div class="skills-list">
+                    <span class="skill-tag">React</span>
+                    <span class="skill-tag">Vue.js</span>
+                    <span class="skill-tag">TypeScript</span>
+                    <span class="skill-tag">HTML5</span>
+                    <span class="skill-tag">CSS3</span>
+                    <span class="skill-tag">Tailwind CSS</span>
+                </div>
+            </div>
+            
+            <div class="skill-category">
+                <h3>Backend Technologies</h3>
+                <div class="skills-list">
+                    <span class="skill-tag">Node.js</span>
+                    <span class="skill-tag">Express.js</span>
+                    <span class="skill-tag">Python</span>
+                    <span class="skill-tag">Django</span>
+                    <span class="skill-tag">PostgreSQL</span>
+                    <span class="skill-tag">MongoDB</span>
+                </div>
+            </div>
+            
+            <div class="skill-category">
+                <h3>Tools & Platforms</h3>
+                <div class="skills-list">
+                    <span class="skill-tag">Git</span>
+                    <span class="skill-tag">Docker</span>
+                    <span class="skill-tag">AWS</span>
+                    <span class="skill-tag">Kubernetes</span>
+                    <span class="skill-tag">CI/CD</span>
+                    <span class="skill-tag">Webpack</span>
+                </div>
+            </div>
+        </section>
+        
+        <section class="section">
+            <h2>Education</h2>
+            
+            <div class="education-item">
+                <div class="job-title">Bachelor of Science in Computer Science</div>
+                <div class="company">University of Texas at Austin</div>
+                <div class="date">Graduated: May 2018 | GPA: 3.8/4.0</div>
+            </div>
+            
+            <div class="education-item">
+                <div class="job-title">Full Stack Web Development Bootcamp</div>
+                <div class="company">Code Academy Online</div>
+                <div class="date">Completed: Mar 2018</div>
+            </div>
+        </section>
+        
+        <section class="section">
+            <h2>Certifications</h2>
+            <ul style="margin-left: 20px;">
+                <li>AWS Certified Solutions Architect - Associate (2021)</li>
+                <li>Kubernetes for Developers (2021)</li>
+                <li>Microsoft Azure Developer Associate (2020)</li>
+            </ul>
+        </section>
+    </div>
+</body>
+</html>
